@@ -1,0 +1,21 @@
+
+### Customer Registration
+POST http://localhost:5000/auth/register
+Content-Type: application/json
+
+{
+  "email": "customer@gmail.com",
+  "full_name": "Rahul Sharma",
+  "password": "Rahul@123"
+}
+
+### Customer Login
+POST http://localhost:5000/auth/login
+Content-Type: application/json
+
+{
+  "email": "customer@gmail.com",
+  "password": "Rahul@123"
+}
+
+
